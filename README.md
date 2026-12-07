@@ -34,6 +34,7 @@
 | 프로젝트 | 무엇 | 기술 |
 |---|---|---|
 | [**activity-forge**](https://github.com/dbtjrgh/activity-forge) | 학습 액티비티 양산 자동화 데스크톱 앱 — AI 가 쓴 코드를 타입 검사가 막고 3회까지 재시도, 완성본 857개 점검으로 결함 9개 발견, figma 화면 해석, 자체 업데이트 배포 | Electron · TypeScript · React · Claude Code |
+| [**kice-course-pipeline**](https://github.com/dbtjrgh/kice-course-pipeline) | KICE 기초학력 콘텐츠 차시 양산 게이트 파이프라인 — 사람 판단에서만 멈추는 작업 순서, 미리보기를 직접 눌러 보는 점검기 10개(막힘 · 오답 흐림 · Figma 픽셀 대조 · 받아쓰기 대조 등), 같은 실수 53유형을 장치로 막는 표, AI 작업자 현황판 | Node.js · TypeScript · Playwright · Claude Code |
 | [**hospital-social-story**](https://github.com/dbtjrgh/hospital-social-story) | 발달장애인 병원 검사 연습 화면과 병원용 잠금 편집기 — 연습 9종, 병원이 사진 · 영상 · 소리만 바꿔 쓰는 설치형 편집기, Playwright 시험 79개(폰 · 아이폰 크기 포함) | Electron · JavaScript · Playwright |
 | [**device-qa-board**](https://github.com/dbtjrgh/device-qa-board) | 학습 액티비티 648개를 태블릿 · 전자칠판 실기기에서 검수한 기록 도구 — 기기별 문제 기록, 같은 모듈 판단으로 검수 범위를 줄이고, 같은 기록을 현황 화면 · A4 PDF 보고서로 | JavaScript · Cloudflare Workers · D1 |
 | [**Limbus Company 로비 테스트**](https://broadleaf-cone-10f.notion.site/46ad3026dd6f41819442a1331edf6bee) | 개인 연습으로 v1.102.0 업데이트 로비를 PC 라이브 서버에서 7개 영역 206케이스로 테스트, Pass 193 · Fail 2 · Not Test 11 (2026.04) | QA · TC |
