@@ -22,13 +22,13 @@ TypeScript와 PixiJS로 학습 콘텐츠 406개를 만들었고, 제작 앱과 �
 
 ### 대표 프로젝트
 
-회사에서 만든 것은 회사와 고객 자료를 덜어 낸 공개본입니다. 동료가 만든 부분은 각 저장소의 README에 적었습니다.
+회사에서 만든 것은 회사와 고객 자료를 덜어 낸 공개본입니다.
 
 | 프로젝트 | 무엇 | 기술 |
 |---|---|---|
 | [**activity-forge**](https://github.com/dbtjrgh/activity-forge) | 학습 콘텐츠 제작 앱. AI가 쓴 코드를 타입과 스펙으로 검사하고, 걸리면 다시 맡깁니다. 1인 개발 | Electron, React, TypeScript, Claude Code |
-| [**kice-course-pipeline**](https://github.com/dbtjrgh/kice-course-pipeline) | 초등 기초학력 콘텐츠를 만들고 점검하는 파이프라인. 화면을 직접 눌러 보고 끝까지 풀어 보며, 소리와 Figma 화면을 대조합니다 | TypeScript, Node.js, Playwright, Claude Code |
-| [**hospital-social-story**](https://github.com/dbtjrgh/hospital-social-story) | 발달장애인이 병원 검사 5종을 미리 연습하는 웹 화면과, 병원이 사진과 영상과 소리만 바꿀 수 있는 잠금 편집기 | JavaScript, TypeScript, Electron, Playwright |
+| [**kice-course-pipeline**](https://github.com/dbtjrgh/kice-course-pipeline) | 초등 기초학력 콘텐츠를 만들고 점검하는 파이프라인. 화면을 직접 눌러 보고 끝까지 풀어 보며, 소리와 Figma 화면을 대조합니다. 편집기와 서버의 뼈대는 동료가 만들었습니다 | TypeScript, Node.js, Playwright, Claude Code |
+| [**hospital-social-story**](https://github.com/dbtjrgh/hospital-social-story) | 발달장애인이 병원 검사 5종을 미리 연습하는 웹 화면과, 병원이 사진과 영상과 소리만 바꿀 수 있는 잠금 편집기. Electron 앱의 첫 뼈대는 동료가 만들었습니다 | JavaScript, TypeScript, Electron, Playwright |
 | [**device-qa-board**](https://github.com/dbtjrgh/device-qa-board) | 학습 콘텐츠 648개를 태블릿과 전자칠판에서 검수한 기록 도구. 같은 기록으로 현황 화면과 A4 보고서를 만듭니다. 1인 개발 | JavaScript, Cloudflare Workers, D1 |
 
 ### 기술
