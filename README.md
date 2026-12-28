@@ -5,7 +5,7 @@
 
 <b>웹 콘텐츠와 그 콘텐츠를 만드는 도구를 개발합니다.</b><br/>
 TypeScript와 PixiJS로 학습 콘텐츠 406개를 만들었고, 제작 앱과 자동검증 기능도 직접 만들었습니다.<br/>
-찾은 버그는 검사 도구로 막아 다시 나오지 않게 합니다.
+자주 나온 실수는 검사 도구에 넣어 자동으로 찾습니다.
 
 </div>
 
@@ -15,10 +15,10 @@ TypeScript와 PixiJS로 학습 콘텐츠 406개를 만들었고, 제작 앱과 �
 
 에듀테크 회사에서 웹 개발을 맡고 있습니다. (2026.05 ~ 재직 중)
 
-- **학습 웹 콘텐츠 개발**: TypeScript, PixiJS 8, Vue 3로 신규 콘텐츠 **406개**를 개발했습니다. 한 호에 맡은 수가 13개에서 79개로 늘었고, 79개를 만드는 기간은 약 3주에서 16일까지 줄었습니다.
-- **콘텐츠 제작 앱**: 반복해서 만드는 일을 줄이려고 Electron 윈도우 앱을 기획부터 배포까지 혼자 개발했습니다. 콘텐츠 하나를 여는 데 25~55초 걸리던 것을 두 번째부터 1초로 줄였습니다.
-- **자동검증 기능**: 한 호 전체의 빠진 파일과 실행 오류를 버튼 하나로 찾습니다. 오탐 원인 10가지를 찾아 누락 경고 2,680건을 실제 누락 **244건**으로 좁혔습니다.
-- **AI 코딩 도구 활용**: Claude Code를 제작 과정에 연결해 코드를 쓰게 하고, 결과는 타입 검사와 직접 만든 점검 도구로 확인합니다.
+- **학습 웹 콘텐츠 개발**: TypeScript, PixiJS 8, Vue 3로 신규 콘텐츠 **406개**를 개발했습니다. 콘텐츠는 호 단위로 나옵니다. 한 호에 맡은 수가 13개에서 79개로 늘었고, 79개를 만드는 데 약 3주 걸리던 것이 16~18일로 줄었습니다.
+- **콘텐츠 제작 앱**: 반복해서 만드는 일을 줄이려고 Electron 윈도우 앱을 기획부터 배포까지 혼자 개발했습니다. 처음 계산한 결과를 저장해, 25~55초 걸리던 콘텐츠 열기를 두 번째부터 1초로 줄였습니다. 화면의 React 코드는 주로 AI 도구로 작성했습니다.
+- **자동검증 기능**: 동료가 만든 팀 배포 사이트에, 한 호 전체의 빠진 파일과 실행 오류를 버튼 하나로 찾는 기능을 더했습니다. 처음에 2,680건 나온 누락 경고는 대부분 잘못된 경고였고, 원인 10가지를 찾아 고쳐 실제 누락 **244건**만 남겼습니다.
+- **AI 코딩 도구 활용**: Claude Code를 매일 씁니다. 여러 개에 일을 나눠 맡기는 현황판과, AI가 쓴 코드를 검사하는 도구를 직접 만들었습니다.
 
 ### 대표 프로젝트
 
@@ -26,10 +26,10 @@ TypeScript와 PixiJS로 학습 콘텐츠 406개를 만들었고, 제작 앱과 �
 
 | 프로젝트 | 무엇 | 기술 |
 |---|---|---|
-| [**activity-forge**](https://github.com/dbtjrgh/activity-forge) | 학습 콘텐츠 제작 앱. AI가 쓴 코드를 타입과 스펙으로 검사하고, 걸리면 다시 맡깁니다. 1인 개발 | Electron, React, TypeScript, Claude Code |
-| [**kice-course-pipeline**](https://github.com/dbtjrgh/kice-course-pipeline) | 초등 기초학력 콘텐츠를 만들고 점검하는 파이프라인. 화면을 직접 눌러 보고 끝까지 풀어 보며, 소리와 Figma 화면을 대조합니다. 편집기와 서버의 뼈대는 동료가 만들었습니다 | TypeScript, Node.js, Playwright, Claude Code |
-| [**hospital-social-story**](https://github.com/dbtjrgh/hospital-social-story) | 발달장애인이 병원 검사 5종을 미리 연습하는 웹 화면과, 병원이 사진과 영상과 소리만 바꿀 수 있는 잠금 편집기. Electron 앱의 첫 뼈대는 동료가 만들었습니다 | JavaScript, TypeScript, Electron, Playwright |
-| [**device-qa-board**](https://github.com/dbtjrgh/device-qa-board) | 학습 콘텐츠 648개를 태블릿과 전자칠판에서 검수한 기록 도구. 같은 기록으로 현황 화면과 A4 보고서를 만듭니다. 1인 개발 | JavaScript, Cloudflare Workers, D1 |
+| [**activity-forge**](https://github.com/dbtjrgh/activity-forge) | 학습 콘텐츠 제작 앱. AI가 쓴 코드의 타입과 빠진 파일을 검사하고, 걸리면 다시 맡깁니다. 1인 개발 | Electron, React, TypeScript, Claude Code |
+| [**kice-course-pipeline**](https://github.com/dbtjrgh/kice-course-pipeline) | 한국교육과정평가원(KICE) 초등 기초학력 콘텐츠를 만들고 점검하는 파이프라인. 단추를 눌러 문제를 끝까지 풀어 보고, 녹음은 원고와, 화면은 Figma 디자인과 대조합니다. 편집기와 서버의 뼈대는 동료가 만들었습니다 | TypeScript, Node.js, Playwright, Claude Code |
+| [**hospital-social-story**](https://github.com/dbtjrgh/hospital-social-story) | 발달장애인이 병원 검사 5종을 미리 연습하는 웹 화면과, 사진과 영상, 소리는 병원이 바꾸고 글은 고치지 못하게 잠근 편집기. Electron 앱의 첫 뼈대는 동료가 만들었습니다 | JavaScript, TypeScript, Electron, Playwright |
+| [**device-qa-board**](https://github.com/dbtjrgh/device-qa-board) | 학습 콘텐츠 648개의 검수 결과를 태블릿과 전자칠판으로 나눠 기록하는 도구. 같은 기록으로 현황 화면과 A4 보고서를 만듭니다. 1인 개발 | JavaScript, Cloudflare Workers, D1 |
 
 ### 기술
 
